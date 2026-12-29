@@ -109,8 +109,8 @@ def render_study(slug, study):
         f'<a href="#{item["id"]}">{escape(item["name"])}</a>'
         for item in renderer.toc_tokens
     )
-    related = " · ".join(
-        f'<a href="../{key}/">Read the {escape(other["name"])} case study →</a>'
+    related = "\n".join(
+        f'<a href="../{key}/">{escape(other["name"])} →</a>'
         for key, other in STUDIES.items() if key != slug
     )
     content = f"""<article>
@@ -130,8 +130,11 @@ def render_study(slug, study):
     </nav>
     <div class="copy">
       {article}
-      <p>{related}</p>
-      <a href="../../#work">← All case studies</a>
+      <nav class="related" aria-label="More case studies">
+        <strong>More case studies</strong>
+        {related}
+        <a href="../../#work">All projects</a>
+      </nav>
     </div>
   </div>
 </article>"""

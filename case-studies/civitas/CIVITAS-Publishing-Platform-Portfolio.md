@@ -148,8 +148,8 @@ CIVITAS brings manuscript production, verified distribution, institutional catal
 
 The result is a publishing system that can grow one work at a time. Adding a verified record supplies the information needed for the next catalog card, publication page and feed entry.
 
-[Publications repository](https://github.com/telozion/civitas-publications) · [GitHub Releases](https://github.com/telozion/civitas-publications/releases) · [CIVITAS Press](https://civitaspress.substack.com/)
+[Browse the CIVITAS catalog ↗](https://civitas.telozion.com/publications/){: .button .site-link} Sign-in required
+{: .site-action}
 
-*The institutional website currently requires sign-in.*
-
-[Visit Site](https://civitas.telozion.com/){: .button}
+[Download editions on GitHub](https://github.com/telozion/civitas-publications/releases) [Read CIVITAS Press](https://civitaspress.substack.com/)
+{: .resources}
