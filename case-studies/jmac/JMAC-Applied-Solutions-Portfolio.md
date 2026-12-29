@@ -1,189 +1,159 @@
 # JMAC Applied Solutions — Integrated Business Website & Operations Platform
 
-A full-stack application combining professional web design, secure customer relationships, project management, commercial workflows and internal financial oversight.
+What happens after someone requests an estimate on your website? This case study follows a JMAC project from the first inquiry through approval, billing and the owner’s review of job costs.
 
 Designed and directed by J.D. McCali · December 2026
 
 ## The business challenge
 
-A customer approves an estimate by email, sends a photograph by text and asks for a change over the phone. The owner keeps the receipt for materials in a truck and the invoice in a separate accounting system. When the customer asks what the final price covers, both parties have to reconstruct the agreement from scattered records.
+Imagine a customer calls about an invoice. They remember approving the original estimate, but they’re unsure when the extra work was added. Can you pull up the approved change, show them what it covered and explain the difference in price while you’re still on the phone?
 
-A small business needs one place to find the approved scope, correspondence, photographs, contracts, invoices and receipts. Customers need access to their own project history while the owner needs a private view of costs.
+That’s hard to do when the estimate is in an email, the approval is in a text thread and the invoice is in a separate system. It gets harder when you have several jobs underway and a truck full of receipts.
+
+If you’re planning a new website, it’s worth asking where customers will go to check those details after they get in touch.
 
 ## The solution
 
-JMAC Applied Solutions was designed as a digital-first service business serving residential and commercial property owners in the Jacksonville area, alongside remote software development, web design and technology consulting clients.
+JMAC Applied Solutions needed a website for two kinds of work. Local customers in the Jacksonville area can inquire about property maintenance and repairs. Remote clients can ask about web development, custom software or technology consulting.
 
-JMAC developed two complementary full-stack applications: a customer-facing marketing website and a private client and operations portal. Together, they cover the practical lifecycle of a service engagement, from the first inquiry and written estimate to signed agreements, progress documentation, invoices and internal financial review.
+Both groups need a clear way to describe a project. Once work begins, they also need a place to review estimates, approve changes and keep track of what they owe.
 
-The project demonstrates how a small business can benefit from its own purpose-built software without adopting several disconnected subscription platforms or maintaining an on-premises server.
+The design connects a business website with a private portal. The owner decides when an inquiry becomes a project and who gets access.
 
-| Application | Purpose |
+| What you need to do | How the system helps |
 | --- | --- |
-| JMAC business website | Establish a professional presence, explain services and receive prospective customer inquiries. |
-| Client portal | Give customers a secure, persistent account for their assigned projects, documents, approvals and communications. |
-| Operations workspace | Give the business owner a centralized environment for managing customers, jobs, commercial records and expenses. |
-| Managed cloud backend | Store and protect business records, deliver notifications and maintain recoverable backups. |
+| Explain your services | The website gives visitors a clear route to the right service and a way to request an estimate. |
+| Keep customers informed | Each customer has a private account for their projects, documents and messages. |
+| Manage the work | The owner can prepare estimates, schedule milestones, post updates and issue invoices. |
+| Review costs | A private ledger connects purchases and receipts to the jobs they belong to. |
 
-**Development status** — Feature-complete private release candidate. The platform is deployed in a restricted pre-launch environment; public access, final owner acceptance and applicable contract-template review remain separate launch requirements.
+**Project status** — The website and portal are in private pre-launch review. The examples below show how the system is designed to work.
 
 ## Marketing website
 
-The business website is the intended public entry point of the system. It helps prospective customers understand the services and begin a project.
+A homeowner looking for help with a repair and a business owner planning a new website arrive on the same home page. Each can go straight to the services that matter to them.
 
-The responsive interface presents two distinct service divisions:
+The home page gives visitors two choices. **Explore Our Services** leads to separate pages for local work and digital projects. **Request an Estimate** takes visitors directly to the contact form. The same navigation and button styles carry through the site, and the layout adjusts to a phone screen.
 
-- Local services: Residential and commercial property maintenance, practical improvements, mechanical troubleshooting, project planning and estimates within the business's permitted scope.
-- Digital solutions: Professional websites, custom software and full-stack applications, cloud infrastructure, technology consulting and applied AI automation.
+The form checks the information a visitor enters and explains what needs correcting. The server validates the request, limits its size and uses Cloudflare Turnstile to screen automated submissions. Resend then handles the email notification.
 
-A reusable visual system provides consistent typography, branding, navigation, service cards, buttons and layouts throughout the website. Dedicated Home, Services, About and Contact pages guide visitors toward a structured inquiry instead of relying exclusively on phone calls or informal messages.
-
-The contact form is backed by a server-side API. It validates submitted information, limits request sizes, verifies Cloudflare Turnstile and passes accepted inquiries to Resend for email delivery. The interface provides appropriate success and failure feedback rather than presenting an email-delivery request as a guaranteed inbox receipt.
-
-The marketing application does not require direct access to confidential customer or financial records. A customer inquiry becomes a portal engagement only when the business creates the appropriate customer and project records.
+For the owner, this means a prospective customer can describe the work before the first call. The website can handle that inquiry without access to anyone’s project files or financial records.
 
 ## The service lifecycle
 
-A business owner may spend much of the day away from a desk: inspecting a property, collecting materials, meeting a customer or delivering technical work remotely. The portal is designed to keep the associated administration accessible from a phone, tablet or desktop.
+Suppose a customer asks for an estimate to repair a damaged wall. After discussing the work, the owner creates a project and sends an invitation. The customer reviews the estimate, signs an agreement and follows the work from the same account.
 
-![Inquiry and project setup, estimate approval, signed agreement, project updates and changes, invoice and recorded settlement](../../docs/assets/images/journey.svg)
+![From inquiry and project setup through estimate approval, signed agreement, project updates, change orders, invoicing and payment](../../docs/assets/images/journey.svg)
 
-The application maintains independent project, estimate, agreement and invoice states so the business can manage exceptions without losing historical records.
+If the repair reveals more damage, the owner can send a change order for approval. The customer can see the additional work and price alongside the original agreement. Both parties can return to those records when the invoice arrives.
 
 ## Customer portal
 
-A customer receives a branded account invitation by email. After verifying their email address and establishing their own password, they can sign into a persistent private account. Customers with multiple jobs can return to the same dashboard throughout their relationship with the business.
+A customer follows an email invitation, verifies their address and sets a password. If they come back for another job, they can use the same account to see both projects.
 
-Their workspace provides:
+From the project dashboard, a customer can:
 
-- Active and historical assigned projects, scopes of work, schedules and milestones.
-- Itemized estimates, downloadable PDFs and clear acceptance, rejection or revision-request controls.
-- Service agreements, electronic signatures, signed documents and change orders.
-- Project progress photographs, important notices and two-way correspondence.
-- Invoices, recorded payment history, outstanding balances and optional external payment links.
+- Check the scope of work, schedule and upcoming milestones.
+- Download an itemized estimate, accept it, decline it or ask for a revision.
+- Sign a service agreement electronically and review proposed changes.
+- View progress photos, read notices and message the business about the job.
+- Find invoices, recorded payments and outstanding balances. The owner can also include an external payment link.
 
-A customer does not need to search through old email threads to find the latest estimate or determine whether additional work was approved. Documents and updates remain associated with the relevant project.
+For a repeat customer, the useful detail is that each conversation stays with the job it concerns. A question about last year’s repair can be answered from that project’s history.
 
 ## Business administration
 
-The administrative workspace brings operational information together while preserving complete business oversight.
+The owner works from a separate view of the same project. That’s where a business can prepare a draft, decide when to share it and see what the customer has approved.
 
-| Workspace | Everyday value |
+| Everyday task | What the owner can do |
 | --- | --- |
-| Customer directory | Manage customer profiles, representatives, invitations and account access. |
-| Project management | Create jobs, assign customers, track schedules and manage milestones. |
-| Estimates | Build itemized proposals, revise drafts and preserve issued versions. |
-| Agreements and change orders | Document authorized work and preserve the exact accepted commercial records. |
-| Project collaboration | Publish updates, organize photographs and maintain project-specific messages. |
-| Invoicing | Issue invoices, record payments and monitor outstanding balances. |
-| Expense management | Document purchases, capture receipts and review operating costs. |
-| Financial overview | Compare recorded revenue and expenses, track project contribution and export records. |
+| Set up a customer | Manage contact details, representatives, invitations and account access. |
+| Plan a job | Assign customers, set dates and track milestones. |
+| Prepare an estimate | Itemize the work, revise the draft and keep a copy of each version sent. |
+| Document an agreement | Retain signed agreements and approved change orders. |
+| Share progress | Post photos and updates and reply to project messages. |
+| Bill for the work | Issue invoices, record payments and see what remains due. |
+| Track expenses | Attach receipts to purchases and review costs by project or category. |
+| Prepare for bookkeeping | Export records for reconciliation with the business’s accounts. |
 
-Private business notes, expenses, receipts and internal financial summaries remain separate from the customer's view.
+Customers see the information shared with them. The owner’s notes, receipts and financial reports stay private.
 
 ## Built for business owners on the go
 
 ![A business owner photographing a purchase receipt at a renovation site](../../docs/assets/images/field.webp)
 
-Consider a typical property maintenance engagement. The owner receives an inquiry through the website, creates a customer account, and prepares an itemized estimate. The customer approves the proposal from their own device, reviews the service agreement and documents their acceptance.
+Picture a stop at the supply store on the way to a job. You can open the portal in your phone’s browser, photograph the receipt and assign the purchase to the project while you still remember what it was for.
 
-During the job, the owner can photograph progress and publish an update from a mobile browser. If additional work is needed, the corresponding change order can be reviewed and approved before the scope changes. After purchasing supplies, the owner can record the expense and photograph the receipt in the separate administrative ledger. From the same phone, the owner can retrieve the signed agreement, message the customer and check the project’s recorded costs.
+At the job site, you can pull up the signed agreement, check the scope and send the customer a progress photo. If they request more work, you can document the change and send it for review before proceeding.
 
-At completion, the owner can issue an invoice, record settlement and review the project's recorded direct costs alongside revenue.
-
-The same workflow can accommodate digital engagements such as website development or custom application projects. Milestones, deliverables and project correspondence replace job-site photographs where appropriate.
-
-The result is a centralized record of what was proposed, what was approved, what was delivered, what was paid and what it cost the business.
+A web design project can follow the same pattern. A client might review a homepage draft, approve an additional page and refer back to that approval when the final invoice arrives.
 
 ## Financial oversight
 
-The expense ledger is intentionally independent of the commercial transaction system. It gives the owner a practical place to document expenditures without automatically modifying customer invoices or requiring bank-account synchronization.
+How much have you billed? How much have you collected? What did you spend to complete the work? Those three figures tell different parts of the story.
 
-Expenses can be classified by vendor, category, business division, date and payment method, with optional project association and business-use allocation. Supporting receipts are stored privately, and review history helps the owner identify missing documentation, duplicate entries or corrections.
+The owner can review invoices and payments alongside expenses for a chosen period. Purchases can be grouped by vendor, category, business division, date or payment method. For a shared purchase, the owner can record the portion used for business.
 
-The financial overview combines read-only commercial revenue records with recorded expenses to provide useful operating indicators:
+The ledger keeps receipts with their entries and retains a history of corrections. Recording a purchase leaves the customer’s invoice intact. The owner can also list upcoming commitments such as hosting renewals separately from expenses already paid.
 
-- Invoiced revenue versus recorded customer payments.
-- Recorded expenditures by period, category and business division.
-- Outstanding invoice balances and recurring financial commitments.
-- Project direct costs, projected contribution and collected-revenue contribution.
-- Filtered CSV exports and receipt inventories for external reconciliation.
+For an individual job, the owner can compare the agreed price and payments received with recorded direct costs. That gives a working estimate of the job’s contribution before overhead, owner labor, taxes and any costs still to be entered.
 
-The reports support operational decisions and external reconciliation. Project contribution excludes unallocated overhead, unrecorded costs, owner labor and taxes.
-
-For a small business, the advantage is straightforward: the owner can monitor whether recorded revenue is keeping pace with operating costs before discovering a problem at the end of a quarter or tax year.
+Filtered CSV exports and receipt inventories give a bookkeeper the records needed to reconcile the figures.
 
 ## Full-stack architecture
 
-The two applications are independently deployed using a shared technology approach. Their separation minimizes unnecessary coupling between the marketing surface and the confidential operational environment.
+The website and portal run separately. That lets the business update its service pages while keeping access to customer files and financial records within the portal.
 
-![The website validates inquiries and sends email. The portal authenticates customers and staff separately, authorizes projects, generates PDFs and uses D1 and private R2 storage with encrypted backups.](../../docs/assets/images/architecture.svg)
+![The website handles inquiries. The portal signs in customers and staff separately, checks project access and stores records and documents with encrypted backups.](../../docs/assets/images/architecture.svg)
 
- Each application runs on its own Cloudflare Worker through OpenNext. The public inquiry system and private operational backend have distinct access boundaries.
+### Website and interface
 
-### Frontend engineering
-| Technology | Application responsibility |
+| Technology | What it does for the business |
 | --- | --- |
-| Next.js App Router | Page routing, rendering, application layouts and server-side endpoints. |
-| React | Interactive forms, dashboards, document workflows and administrative controls. |
-| TypeScript | Typed application models, shared interfaces and maintainable business logic. |
-| Tailwind CSS | Consistent responsive layouts and reusable visual design tokens. |
-| Lucide icons and brand assets | Clear navigation and a cohesive JMAC visual identity. |
+| Next.js and React | Provide the website pages, interactive forms and project dashboards. |
+| TypeScript | Helps developers catch errors when changing how forms and records work together. |
+| Tailwind CSS and Lucide | Keep layouts, controls and icons consistent across phones and desktops. |
 
-The interfaces are designed for ordinary mobile browsers as well as desktops. Owners and customers can use the system directly in a browser.
+### Hosting and integrations
 
-### Backend engineering
-| Technology | Application responsibility |
+| Technology | What it handles |
 | --- | --- |
-| Cloudflare Workers and OpenNext | Serverless application hosting and server-side business logic. |
-| Cloudflare D1 and Drizzle ORM | Relational storage, structured queries and versioned schema migrations. |
-| Cloudflare R2 | Private storage of preserved commercial PDFs, photographs, receipts and backup objects. |
-| Better Auth | Customer email/password accounts, activation, recovery and sessions. |
-| Cloudflare Access | Separate identity-based administrative access. |
-| Cloudflare Turnstile | Abuse prevention for contact and authentication workflows. |
-| Resend | Account invitations, recovery messages and commercial notifications. |
-| pdf-lib | Server-generated, branded commercial documents. |
-| Cloudflare Cron Triggers | Automated backup execution and backup-health checks. |
-
-The server enforces access permissions, document workflows and financial calculations.
+| Cloudflare Workers and OpenNext | Run the website and portal independently without an on-site server. |
+| Cloudflare D1 and Drizzle ORM | Organize customer, project, billing and expense records. |
+| Cloudflare R2 | Stores private documents, photos, receipts and backup copies. |
+| Better Auth and Cloudflare Access | Provide separate sign-in systems for customers and administrators. |
+| Cloudflare Turnstile and Resend | Screen automated submissions and deliver invitations, recovery emails and notifications. |
+| pdf-lib | Generates branded PDF estimates, agreements and invoices. |
+| Cloudflare Cron Triggers | Schedule encrypted backups and checks for missed backups. |
 
 ## Security and business continuity
 
-A business management application must preserve more than a successful login. Its records need to remain reliable, private and recoverable over time.
+**Who can see a project?** The server checks each request against the customer’s assigned projects and the records the business has shared. A customer who receives a link to someone else’s document still needs permission to open it.
 
-The portal's design includes:
+**Which version did the customer approve?** The portal preserves the exact document they reviewed. A digital fingerprint helps verify its integrity. The owner can also review a history of key actions, including approvals and expense corrections.
 
-- Project-scoped access: Customers can retrieve only explicitly assigned and appropriately published records. Administrators have a separate authentication boundary.
-- Protected files: Project documents, customer media and expense receipts are stored privately and served through authorized application endpoints.
-- Commercial record integrity: Issued and executed document bytes are preserved with SHA-256 checksums; approvals reference the exact version reviewed.
-- Financial consistency: Monetary calculations use integer cents and server-side validation, with duplicate-payment and invalid-state protections.
-- Audit history: Significant customer, commercial and expense actions are recorded for administrative review.
-- Recoverability: Native D1 point-in-time recovery is supplemented by scheduled AES-256-GCM encrypted database and media backups, integrity manifests and documented restoration procedures.
+**What happens if a record is lost?** The database can be restored to an earlier point in time. Scheduled encrypted backups cover both the database and private files. Recovery checks and documented procedures help the owner verify that the records can be restored.
 
-The backup design retains rolling database snapshots and preserves active encrypted media backups independently of document age. Recovery testing and backup health checks help the owner assess whether records can be restored.
-
-Production media and remote backups share a provider account. Independent encrypted recovery material and offline copies help protect against loss of account access.
+The primary files and remote backups share a cloud provider account. Keeping encrypted recovery material and offline copies separately gives the business another option if it loses account access.
 
 ## Project outcome
 
-The private release candidate brings the full service engagement into one project record. An owner can trace an invoice back to the scope the customer approved and compare the payment with the costs recorded on the job.
+When a customer asks about an invoice, the owner can look up the original estimate, the approved change and the recorded payment in one place.
 
-The project was developed as a series of bounded implementation phases, beginning with authentication and customer/project management, then expanding into commercial documentation, project collaboration, financial records, recovery and internal expense management.
+That same project gives the owner a way to answer a second question after the call. Did the amount collected cover the direct costs of the work?
 
-The engineering process combines version-controlled source code, local automated qualification, additive database migrations, Cloudflare-compatible builds and staged live verification. Independent review and remediation were incorporated during development.
+The illustrations show how the system works. The interface artwork is conceptual.
 
-This approach avoids requiring a separate server or a complex continuous integration system merely to operate a small-business platform. Infrastructure is managed around actual application requirements, with usage-based costs assessed as the business grows.
+## What this could look like for your business {#commercial-applications}
 
-## Commercial applications
+A landscaping company might want customers to approve seasonal work and see before-and-after photos. A restoration company could organize progress updates and signed changes by property. A consultant or agency might use the same approach to manage proposals, deliverables and client approvals.
 
-The JMAC platform demonstrates a type of custom solution that can be tailored to businesses such as property maintenance companies, construction service providers, landscapers, cleaning and restoration businesses, independent consultants, small professional service firms and digital agencies.
+The starting point for a custom project is the part of your day that takes the most follow-up. Where do customers get stuck? Which details do you enter twice? What do you need to look up when someone calls?
 
-Instead of requiring owners to coordinate a website, separate customer management software, document folders, ad hoc messaging and disconnected expense records, a purpose-built system can concentrate the essential information around each business relationship.
-
-Potential client deployments could incorporate their own branding, domain, service workflows, commercial templates, customer permissions and securely separated infrastructure. Each would be a separate custom development engagement.
-
-## About this case study
-
-The marketing website and contact API were reviewed directly. The portal description draws on engineering closeout reports through Phase 8, with selected features checked against the implementation and recovery documentation. The diagrams explain the system and the interface artwork is illustrative.
+Those answers help shape the website, the customer experience and the tools your team needs behind the scenes.
 
 [Discuss a project with J.D. McCali](https://jdmccali.com/contact)
+
+*The JMAC website currently requires sign-in.*
+
+[Visit Site](https://jmacapplied.com/){: .button}

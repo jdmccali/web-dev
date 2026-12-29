@@ -84,7 +84,7 @@ def render_study(slug, study):
     source = (ROOT / path / study["source"]).read_text(encoding="utf-8")
     heading, subtitle, byline, body = source.split("\n\n", 3)
     title = heading.removeprefix("# ")
-    renderer = markdown.Markdown(extensions=["tables", "toc"])
+    renderer = markdown.Markdown(extensions=["tables", "toc", "attr_list"])
     article = renderer.convert(body.replace("../../docs/assets/", "../../assets/"))
     links = "\n".join(
         f'<a href="#{item["id"]}">{escape(item["name"])}</a>'

@@ -76,7 +76,7 @@ dd + dt { margin-top: 1.7rem; }
 }
 .reading nav { position: sticky; top: 2rem; display: grid; }
 .reading nav a { padding-block: .28rem; color: var(--muted); font-size: .96rem; }
-.reading nav a:hover, .copy a { color: var(--gold); }
+.reading nav a:hover, .copy a:not(.button) { color: var(--gold); }
 .reading nav strong { margin-bottom: .7rem; }
 .copy h2 { font-size: clamp(1.85rem, 3vw, 2.7rem); scroll-margin-top: 1.5rem; }
 .copy h2:not(:first-child) { margin-top: 4.5rem; border-top: 1px solid var(--line); padding-top: 3rem; }
