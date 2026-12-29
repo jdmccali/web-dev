@@ -13,8 +13,18 @@ STUDIES = {
     "jmac": {
         "source": "JMAC-Applied-Solutions-Portfolio.md",
         "name": "JMAC Applied Solutions",
+        "status": "Private release candidate",
         "summary": "A service business can take a customer from the first inquiry to a signed agreement, track the work and see what each project earned. Explore the website and private operations portal behind that process.",
         "alt": "Illustrative project dashboard on a tablet beside a phone, tape measure and floor plan",
+    },
+    "hearth-os": {
+        "source": "Hearth-OS-Website-Portfolio.md",
+        "name": "Hearth OS",
+        "status": "Product website · Pre-launch review",
+        "summary": "How do you explain self-hosting to a new user and a systems administrator? Explore the design of HearthOS.dev, from its guided tour to the architecture behind Telozion’s platform.",
+        "alt": "Illustration of a server with a glowing Hearth OS fireplace emblem connected to three smaller units",
+        "thumbnail": "hearth-os-thumb.webp",
+        "thumbnail_alt": "The Hearth OS fireplace emblem illuminated on a dark server faceplate",
     },
 }
 
@@ -90,10 +100,14 @@ def render_study(slug, study):
         f'<a href="#{item["id"]}">{escape(item["name"])}</a>'
         for item in renderer.toc_tokens
     )
+    related = " · ".join(
+        f'<a href="../{key}/">Read the {escape(other["name"])} case study →</a>'
+        for key, other in STUDIES.items() if key != slug
+    )
     content = f"""<article>
   <div class="hero">
     <div>
-      <p class="label">Private release candidate</p>
+      <p class="label">{study['status']}</p>
       <h1>{escape(title)}</h1>
       <p class="lead">{escape(subtitle)}</p>
       <p class="byline">{escape(byline)}</p>
@@ -107,6 +121,7 @@ def render_study(slug, study):
     </nav>
     <div class="copy">
       {article}
+      <p>{related}</p>
       <a href="../../#work">← All case studies</a>
     </div>
   </div>
@@ -117,13 +132,15 @@ def render_study(slug, study):
 def render_home():
     work = []
     for slug, study in STUDIES.items():
-        work.append(f"""<section class="feature">
-  <img src="assets/images/{slug}.webp" width="1500" height="1000" alt="{study['alt']}">
+        thumbnail = study.get("thumbnail", f"{slug}.webp")
+        alt = study.get("thumbnail_alt", study["alt"])
+        work.append(f"""<section class="feature" id="{slug}">
+  <img src="assets/images/{thumbnail}" width="1500" height="1000" alt="{alt}">
   <div>
-    <p class="label">Case study · Private release candidate</p>
+    <p class="label">Case study · {study['status']}</p>
     <h2>{study['name']}</h2>
     <p>{study['summary']}</p>
-    <a class="button" href="case-studies/{slug}/">Read the case study →</a>
+    <a class="button" href="case-studies/{slug}/" aria-label="Read the {study['name']} case study">Read the case study →</a>
   </div>
 </section>""")
     alt = "A responsive website on a laptop and phone beside a glass model of cloud servers"

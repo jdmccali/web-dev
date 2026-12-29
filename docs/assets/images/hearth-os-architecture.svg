@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 790" role="img" aria-labelledby="title desc">
+  <title id="title">Hearth OS website and self-hosted infrastructure</title>
+  <desc id="desc">The website on Cloudflare Pages links to documentation. A separate Linux host runs Hearth OS, Docker Compose, routing and identity services, with backup and recovery tools.</desc>
+  <rect width="720" height="790" rx="18" fill="#0b101b"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#f8fafc" font-size="25">
+    <g fill="#fbc878" font-size="19" font-weight="bold" letter-spacing="2">
+      <text x="360" y="46">PRODUCT WEBSITE</text>
+      <text x="360" y="342">OPERATOR’S LINUX HOST</text>
+    </g>
+    <g fill="#161f30" stroke="#455066" stroke-width="1.5">
+      <rect x="30" y="68" width="660" height="88" rx="10"/>
+      <rect x="30" y="198" width="660" height="82" rx="10"/>
+      <rect x="30" y="366" width="660" height="88" rx="10"/>
+      <rect x="30" y="510" width="314" height="92" rx="10"/>
+      <rect x="376" y="510" width="314" height="92" rx="10"/>
+      <rect x="30" y="654" width="660" height="100" rx="10"/>
+    </g>
+    <g fill="none" stroke="#b98d52" stroke-width="3">
+      <path d="M360 156v42m-8-9 8 9 8-9"/>
+      <path d="M360 454v28H187v28m173-28h173v28"/>
+      <path d="M187 602v26h346v-26M360 628v26"/>
+    </g>
+    <path d="M30 306h660" stroke="#66758c" stroke-dasharray="7 7"/>
+    <g font-weight="bold">
+      <text x="360" y="105">HearthOS.dev</text>
+      <text x="360" y="232">Product documentation</text>
+      <text x="360" y="403">Hearth OS administration</text>
+      <text x="187" y="548">Caddy</text>
+      <text x="533" y="548">LLDAP + Dex</text>
+      <text x="360" y="694">Docker Compose</text>
+    </g>
+    <g fill="#cdd7e5" font-size="22">
+      <text x="360" y="135">Static Next.js pages on Cloudflare Pages</text>
+      <text x="360" y="261">Setup guides, operator manual and release notes</text>
+      <text x="360" y="433">Configuration, service management and recovery</text>
+      <text x="187" y="580">Routing and HTTPS</text>
+      <text x="533" y="580">Directory and sign-in</text>
+      <text x="360" y="726">Application stacks and persistent storage</text>
+    </g>
+  </g>
+</svg>

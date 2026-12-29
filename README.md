@@ -3,6 +3,7 @@
 [J.D. McCali’s portfolio](https://jdmccali.github.io/web-dev/) explores how custom websites and business applications work together.
 
 - [JMAC Applied Solutions](https://jdmccali.github.io/web-dev/case-studies/jmac/) · [Editorial source](case-studies/jmac/JMAC-Applied-Solutions-Portfolio.md)
+- [Hearth OS](https://jdmccali.github.io/web-dev/case-studies/hearth-os/) · [Editorial source](case-studies/hearth-os/Hearth-OS-Website-Portfolio.md)
 - [Personal portfolio](https://jdmccali.com/portfolio) · [Contact](https://jdmccali.com/contact)
 
 ## Publishing
