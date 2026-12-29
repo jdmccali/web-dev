@@ -26,6 +26,15 @@ STUDIES = {
         "thumbnail": "hearth-os-thumb.webp",
         "thumbnail_alt": "The Hearth OS fireplace emblem illuminated on a dark server faceplate",
     },
+    "civitas": {
+        "source": "CIVITAS-Publishing-Platform-Portfolio.md",
+        "name": "CIVITAS",
+        "status": "Automated publishing & digital distribution",
+        "summary": "Follow a manuscript from private editorial review to signed PDFs, verified downloads and an institutional catalog. See how a publisher can automate distribution or manage a release by hand.",
+        "alt": "Illustration of a manuscript, laptop, bound editions and a tablet on a library desk",
+        "thumbnail": "civitas-thumb.webp",
+        "thumbnail_alt": "Illustration of a navy CIVITAS volume with a gold column and laurel beside an e-reader",
+    },
 }
 
 
@@ -107,7 +116,7 @@ def render_study(slug, study):
     content = f"""<article>
   <div class="hero">
     <div>
-      <p class="label">{study['status']}</p>
+      <p class="label">{escape(study['status'])}</p>
       <h1>{escape(title)}</h1>
       <p class="lead">{escape(subtitle)}</p>
       <p class="byline">{escape(byline)}</p>
@@ -137,12 +146,16 @@ def render_home():
         work.append(f"""<section class="feature" id="{slug}">
   <img src="assets/images/{thumbnail}" width="1500" height="1000" alt="{alt}">
   <div>
-    <p class="label">Case study · {study['status']}</p>
+    <p class="label">Case study · {escape(study['status'])}</p>
     <h2>{study['name']}</h2>
     <p>{study['summary']}</p>
     <a class="button" href="case-studies/{slug}/" aria-label="Read the {study['name']} case study">Read the case study →</a>
   </div>
 </section>""")
+    project_links = "\n".join(
+        f'<a href="#{slug}">{escape(study["name"])}</a>'
+        for slug, study in STUDIES.items()
+    )
     alt = "A responsive website on a laptop and phone beside a glass model of cloud servers"
     content = f"""<section class="hero">
   <div>
@@ -154,12 +167,15 @@ def render_home():
   <img src="assets/images/portfolio.webp" width="1500" height="1000" alt="{alt}">
 </section>
 <div id="work">
-  {''.join(work)}
+  <nav class="project-index" aria-label="Featured projects">
+    {project_links}
+  </nav>
+  {chr(10).join(work)}
 </div>
 <section class="practice">
   <div>
     <h2>What I build</h2>
-    <p>I design websites and the software behind them. A customer can request an estimate online, approve it from a phone and return to the same account for updates and invoices.</p>
+    <p>I design websites and the software behind them. These projects show how a business can manage customer approvals, how a software team can explain its infrastructure and how a publisher can turn a manuscript into a verified release.</p>
   </div>
   <dl>
     <dt>Web design and branding</dt>
@@ -168,6 +184,8 @@ def render_home():
     <dd>Secure accounts, project dashboards, approvals, document generation and financial records.</dd>
     <dt>Cloud systems and integration</dt>
     <dd>Server APIs, relational databases, automated notifications, private storage and encrypted backups.</dd>
+    <dt>Publishing and distribution</dt>
+    <dd>Document production, versioned releases, verified downloads and generated catalogs.</dd>
   </dl>
 </section>
 <section class="contact">

@@ -4,6 +4,7 @@
 
 - [JMAC Applied Solutions](https://jdmccali.github.io/web-dev/case-studies/jmac/) · [Editorial source](case-studies/jmac/JMAC-Applied-Solutions-Portfolio.md)
 - [Hearth OS](https://jdmccali.github.io/web-dev/case-studies/hearth-os/) · [Editorial source](case-studies/hearth-os/Hearth-OS-Website-Portfolio.md)
+- [CIVITAS](https://jdmccali.github.io/web-dev/case-studies/civitas/) · [Editorial source](case-studies/civitas/CIVITAS-Publishing-Platform-Portfolio.md)
 - [Personal portfolio](https://jdmccali.com/portfolio) · [Contact](https://jdmccali.com/contact)
 
 ## Publishing

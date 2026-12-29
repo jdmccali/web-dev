@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 660" role="img" aria-labelledby="title">
+  <title id="title">Full pipeline and expedited manual release workflow</title>
+  <rect width="720" height="660" rx="16" fill="#101a29"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#f8f5ee">
+    <g fill="none" stroke="#e2b471" stroke-width="3">
+      <path d="M360 111v20H187v19m173-19h173v19M187 236v36M533 236v36M187 358v36M533 358v36M187 480v24h346v-24M360 504v26"/>
+    </g>
+    <g transform="translate(30 25)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Approved edition</text>
+      <text x="330" y="65" font-size="21">Manuscript, metadata, license and release scope</text>
+    </g>
+    <g transform="translate(30 150)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Full pipeline</text>
+      <text x="157" y="65" font-size="21">publish.py</text>
+    </g>
+    <g transform="translate(376 150)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Expedited workflow</text>
+      <text x="157" y="65" font-size="21">expedited_release.py</text>
+    </g>
+    <g transform="translate(30 272)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Build and qualify</text>
+      <text x="157" y="65" font-size="21">Check the release inventory</text>
+    </g>
+    <g transform="translate(376 272)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Prepare the kit</text>
+      <text x="157" y="65" font-size="21">Build or reuse checked files</text>
+    </g>
+    <g transform="translate(30 394)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Automated transfer</text>
+      <text x="157" y="65" font-size="21">Authorized destinations</text>
+    </g>
+    <g transform="translate(376 394)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Manual upload</text>
+      <text x="157" y="65" font-size="21">GitHub and optional backup</text>
+    </g>
+    <g transform="translate(30 530)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Verify the distributed files</text>
+      <text x="330" y="65" font-size="21">Check published downloads before updating release records</text>
+    </g>
+    <text x="360" y="645" font-size="20" fill="#e2b471">The website catalog updates separately.</text>
+  </g>
+</svg>

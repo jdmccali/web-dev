@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 634" role="img" aria-labelledby="title">
+  <title id="title">How the institutional catalog is generated</title>
+  <rect width="720" height="634" rx="16" fill="#101a29"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#f8f5ee">
+    <g fill="none" stroke="#e2b471" stroke-width="3">
+      <path d="M360 110v32M360 228v32M360 346v32M360 464v32"/>
+    </g>
+    <g transform="translate(30 24)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Publication records</text>
+      <text x="330" y="65" font-size="21">Title, author, edition, date, subject and artwork</text>
+    </g>
+    <g transform="translate(30 142)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Verified release information</text>
+      <text x="330" y="65" font-size="21">Approved downloads, file sizes and checksums</text>
+    </g>
+    <g transform="translate(30 260)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Catalog synchronization</text>
+      <text x="330" y="65" font-size="21">Match the work and edition, then validate the record</text>
+    </g>
+    <g transform="translate(30 378)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Website content files</text>
+      <text x="330" y="65" font-size="21">Written JSON catalog and optimized WebP covers</text>
+    </g>
+    <g transform="translate(30 496)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Static website build</text>
+      <text x="330" y="65" font-size="21">Catalog cards, individual pages, RSS and sitemap</text>
+    </g>
+    <text x="360" y="614" font-size="20" fill="#e2b471">A separate deployment publishes the updated site.</text>
+  </g>
+</svg>

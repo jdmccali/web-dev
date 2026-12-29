@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 774" role="img" aria-labelledby="title">
+  <title id="title">The CIVITAS publishing ecosystem</title>
+  <rect width="720" height="774" rx="16" fill="#101a29"/>
+  <g font-family="Arial,sans-serif" text-anchor="middle" fill="#f8f5ee">
+    <g fill="none" stroke="#e2b471" stroke-width="3">
+      <path d="M360 112v32M360 230v32M360 348v32M360 466v17H187v17m173-17h173v17M187 586v16h346v-16M187 602v52M533 602v52"/>
+    </g>
+    <g transform="translate(30 26)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Private development repository</text>
+      <text x="330" y="65" font-size="21">Manuscripts, research, metadata and templates</text>
+    </g>
+    <g transform="translate(30 144)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Document production and checks</text>
+      <text x="330" y="65" font-size="21">Compile, sign, check and package the edition</text>
+    </g>
+    <g transform="translate(30 262)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Qualified publication files</text>
+      <text x="330" y="65" font-size="21">Approved PDFs, reader archive and checksums</text>
+    </g>
+    <g transform="translate(30 380)">
+      <rect width="660" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="330" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Authorized distribution</text>
+      <text x="330" y="65" font-size="21">Automated transfers or manual upload and verification</text>
+    </g>
+    <g transform="translate(30 500)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">GitHub Releases</text>
+      <text x="157" y="65" font-size="21">Public reader downloads</text>
+    </g>
+    <g transform="translate(376 500)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Google Drive</text>
+      <text x="157" y="65" font-size="21">Backup or approved sharing</text>
+    </g>
+    <g transform="translate(30 654)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">Institutional website</text>
+      <text x="157" y="65" font-size="21">Generated catalog</text>
+    </g>
+    <g transform="translate(376 654)">
+      <rect width="314" height="86" rx="10" fill="#1c2c42" stroke="#65758b"/>
+      <text x="157" y="34" font-size="25" font-weight="bold" fill="#ffcf84">CIVITAS Press</text>
+      <text x="157" y="65" font-size="21">Editorial posts on Substack</text>
+    </g>
+    <text x="360" y="632" font-size="20" fill="#e2b471">Verified links</text>
+  </g>
+</svg>
