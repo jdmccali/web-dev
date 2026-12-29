@@ -98,10 +98,7 @@ def render_study(slug, study):
       <p class="lead">{escape(subtitle)}</p>
       <p class="byline">{escape(byline)}</p>
     </div>
-    <figure>
-      <img src="../../assets/images/{slug}.webp" width="1500" height="1000" alt="{study['alt']}">
-      <figcaption>Concept illustration of the project workspace</figcaption>
-    </figure>
+    <img src="../../assets/images/{slug}.webp" width="1500" height="1000" alt="{study['alt']}">
   </div>
   <div class="reading">
     <nav aria-label="Article sections">
