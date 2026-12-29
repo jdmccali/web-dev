@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 610" role="img" aria-labelledby="title">
+  <title id="title">Customer journey from inquiry through settlement</title>
+  <rect width="720" height="610" rx="16" fill="#151515"/>
+  <g font-family="Arial,sans-serif" font-size="23" fill="#f9f7f2" text-anchor="middle">
+    <g transform="translate(0 55)">
+      <path d="M55 15v70" stroke="#8f6e3b" stroke-width="2"/>
+      <circle cx="55" r="12" fill="#ffc56d"/>
+      <text x="94" y="-3" font-size="27" font-weight="bold" text-anchor="start">Inquiry</text>
+      <text x="94" y="31" text-anchor="start" fill="#d3d1cc">The owner creates a customer account and project.</text>
+    </g>
+    <g transform="translate(0 155)">
+      <path d="M55 15v70" stroke="#8f6e3b" stroke-width="2"/>
+      <circle cx="55" r="12" fill="#ffc56d"/>
+      <text x="94" y="-3" font-size="27" font-weight="bold" text-anchor="start">Estimate</text>
+      <text x="94" y="31" text-anchor="start" fill="#d3d1cc">The customer reviews the scope and approves a price.</text>
+    </g>
+    <g transform="translate(0 255)">
+      <path d="M55 15v70" stroke="#8f6e3b" stroke-width="2"/>
+      <circle cx="55" r="12" fill="#ffc56d"/>
+      <text x="94" y="-3" font-size="27" font-weight="bold" text-anchor="start">Agreement</text>
+      <text x="94" y="31" text-anchor="start" fill="#d3d1cc">Both parties sign the agreed version.</text>
+    </g>
+    <g transform="translate(0 355)">
+      <path d="M55 15v70" stroke="#8f6e3b" stroke-width="2"/>
+      <circle cx="55" r="12" fill="#ffc56d"/>
+      <text x="94" y="-3" font-size="27" font-weight="bold" text-anchor="start">Project work</text>
+      <text x="94" y="31" text-anchor="start" fill="#d3d1cc">Updates, photos and approved changes stay together.</text>
+    </g>
+    <g transform="translate(0 455)">
+      <path d="M55 15v70" stroke="#8f6e3b" stroke-width="2"/>
+      <circle cx="55" r="12" fill="#ffc56d"/>
+      <text x="94" y="-3" font-size="27" font-weight="bold" text-anchor="start">Invoice</text>
+      <text x="94" y="31" text-anchor="start" fill="#d3d1cc">The owner bills for the authorized work.</text>
+    </g>
+    <g transform="translate(0 555)">
+
+      <circle cx="55" r="12" fill="#ffc56d"/>
+      <text x="94" y="-3" font-size="27" font-weight="bold" text-anchor="start">Settlement</text>
+      <text x="94" y="31" text-anchor="start" fill="#d3d1cc">The owner records payment and closes the project.</text>
+    </g>
+  </g>
+</svg>

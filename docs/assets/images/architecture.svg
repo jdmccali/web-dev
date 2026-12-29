@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 760" role="img" aria-labelledby="title">
+  <title id="title">Marketing and operations applications on separate Cloudflare Workers</title>
+  <rect width="720" height="760" rx="16" fill="#151515"/>
+  <g font-family="Arial,sans-serif" font-size="23" fill="#f9f7f2" text-anchor="middle">
+    <path d="M360 120v40M190 385v23h340v-23M360 408v30M360 524v24H190v24M360 548h170v24M190 658v21h340v-21M360 679v19" fill="none" stroke="#bf9153" stroke-width="3"/>
+    <text x="360" y="53" font-weight="bold">Marketing website · Cloudflare Worker</text>
+    <text x="360" y="87" fill="#ccc">Next.js and React</text>
+        <g transform="translate(30 136)">
+      <rect width="660" height="86" rx="8" fill="#242424" stroke="#52504c"/>
+      <text x="330" y="34" font-weight="bold" fill="#ffca79">Inquiry API</text>
+      <text x="330" y="65" font-size="21">Validation → Turnstile → Resend email</text>
+    </g>
+    <path d="M30 252h660" stroke="#595959" stroke-dasharray="6 8"/>
+    <text x="360" y="285" font-weight="bold">Private portal · Cloudflare Worker</text>
+        <g transform="translate(30 302)">
+      <rect width="320" height="86" rx="8" fill="#242424" stroke="#52504c"/>
+      <text x="160" y="34" font-weight="bold" fill="#ffca79">Customer workspace</text>
+      <text x="160" y="65" font-size="21">Better Auth</text>
+    </g>
+        <g transform="translate(370 302)">
+      <rect width="320" height="86" rx="8" fill="#242424" stroke="#52504c"/>
+      <text x="160" y="34" font-weight="bold" fill="#ffca79">Business administration</text>
+      <text x="160" y="65" font-size="21">Cloudflare Access</text>
+    </g>
+        <g transform="translate(30 438)">
+      <rect width="660" height="86" rx="8" fill="#242424" stroke="#52504c"/>
+      <text x="330" y="34" font-weight="bold" fill="#ffca79">Application services</text>
+      <text x="330" y="65" font-size="21">Project permissions · PDF generation · Notifications</text>
+    </g>
+        <g transform="translate(30 572)">
+      <rect width="320" height="86" rx="8" fill="#242424" stroke="#52504c"/>
+      <text x="160" y="34" font-weight="bold" fill="#ffca79">D1 and Drizzle ORM</text>
+      <text x="160" y="65" font-size="21">Structured records</text>
+    </g>
+        <g transform="translate(370 572)">
+      <rect width="320" height="86" rx="8" fill="#242424" stroke="#52504c"/>
+      <text x="160" y="34" font-weight="bold" fill="#ffca79">Private R2 storage</text>
+      <text x="160" y="65" font-size="21">PDFs, photos and receipts</text>
+    </g>
+    <rect x="30" y="698" width="660" height="44" rx="8" fill="#ffca79"/>
+    <text x="360" y="728" fill="#171717" font-weight="bold">Scheduled encrypted backups in private R2</text>
+  </g>
+</svg>
