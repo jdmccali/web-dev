@@ -92,11 +92,7 @@ dd + dt { margin-top: 1.7rem; }
 .copy a:not(.button):hover { color: white; }
 .site-action {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .75rem 1.25rem;
   margin: 2rem 0 1rem;
-  font-size: .95rem;
 }
 .site-link {
   margin: 0;
@@ -146,7 +142,7 @@ th { color: var(--gold); }
   header nav, footer nav { gap: 1rem; font-size: .95rem; }
   .reading > nav { grid-template-columns: 1fr; }
   .reading > nav a { padding-block: .4rem; }
-  .site-action, .resources, .related { flex-direction: column; align-items: flex-start; }
+  .resources, .related { flex-direction: column; align-items: flex-start; }
   .site-link { width: 100%; text-align: center; padding-inline: .65rem; }
   .resources, .related { gap: 0; }
   .related a:last-child { margin-left: 0; }

@@ -93,7 +93,7 @@ HearthOS.dev gives Telozion a dedicated product website with a guided tour, a fe
 
 The site demonstrates how J.D. McCali’s product and architectural decisions translate into a responsive website that a technical team can maintain as the product develops.
 
-[Take the Hearth OS tour ↗](https://hearthos.dev/){: .button .site-link} Sign-in required
+[Take the Hearth OS tour ↗](https://hearthos.dev/){: .button .site-link}
 {: .site-action}
 
 [Learn about Telozion](https://telozion.com/) [Discuss a project with J.D. McCali](https://jdmccali.com/contact)

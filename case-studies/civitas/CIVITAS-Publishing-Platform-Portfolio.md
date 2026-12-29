@@ -32,7 +32,7 @@ The catalog lets a reader filter by discipline and switch between publication-nu
 
 ![Three CIVITAS catalog cards showing cover artwork, publication numbers, disciplines, edition information and PDF links.](../../docs/assets/images/civitas-catalog.webp)
 
-*Both images show the institutional website’s local static export. The site currently requires sign-in.*
+*Both images show the institutional website’s local static export.*
 
 A reader can open the PDF from the card or inspect the full publication record. The detail page gives the abstract, edition details, file sizes, supporting documents and verification information, with a companion essay link when one is recorded.
 
@@ -148,7 +148,7 @@ CIVITAS brings manuscript production, verified distribution, institutional catal
 
 The result is a publishing system that can grow one work at a time. Adding a verified record supplies the information needed for the next catalog card, publication page and feed entry.
 
-[Browse the CIVITAS catalog ↗](https://civitas.telozion.com/publications/){: .button .site-link} Sign-in required
+[Browse the CIVITAS catalog ↗](https://civitas.telozion.com/publications/){: .button .site-link}
 {: .site-action}
 
 [Download editions on GitHub](https://github.com/telozion/civitas-publications/releases) [Read CIVITAS Press](https://civitaspress.substack.com/)

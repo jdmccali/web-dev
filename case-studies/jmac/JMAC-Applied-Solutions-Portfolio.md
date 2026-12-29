@@ -152,7 +152,7 @@ The starting point for a custom project is the part of your day that takes the m
 
 Those answers help shape the website, the customer experience and the tools your team needs behind the scenes.
 
-[See JMAC in action ↗](https://jmacapplied.com/){: .button .site-link} Sign-in required
+[See JMAC in action ↗](https://jmacapplied.com/){: .button .site-link}
 {: .site-action}
 
 [Discuss a project with J.D. McCali](https://jdmccali.com/contact)
