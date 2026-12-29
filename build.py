@@ -13,7 +13,7 @@ STUDIES = {
     "jmac": {
         "source": "JMAC-Applied-Solutions-Portfolio.md",
         "name": "JMAC Applied Solutions",
-        "summary": "I designed the JMAC website to help people find a service and request an estimate. The private portal gives customers a place to follow the job from the first estimate through payment.",
+        "summary": "A service business can take a customer from the first inquiry to a signed agreement, track the work and see what each project earned. Explore the website and private operations portal behind that process.",
         "alt": "Illustrative project dashboard on a tablet beside a phone, tape measure and floor plan",
     },
 }
@@ -83,10 +83,6 @@ def render_study(slug, study):
     path = f"case-studies/{slug}/"
     source = (ROOT / path / study["source"]).read_text(encoding="utf-8")
     heading, subtitle, byline, body = source.split("\n\n", 3)
-    visit = ""
-    if body.startswith("["):
-        link, body = body.split("\n\n", 1)
-        visit = markdown.markdown(link, extensions=["attr_list"])
     title = heading.removeprefix("# ")
     renderer = markdown.Markdown(extensions=["tables", "toc"])
     article = renderer.convert(body.replace("../../docs/assets/", "../../assets/"))
@@ -97,11 +93,10 @@ def render_study(slug, study):
     content = f"""<article>
   <div class="hero">
     <div>
-      <p class="label">Website &amp; client portal</p>
+      <p class="label">Private release candidate</p>
       <h1>{escape(title)}</h1>
       <p class="lead">{escape(subtitle)}</p>
       <p class="byline">{escape(byline)}</p>
-      {visit}
     </div>
     <figure>
       <img src="../../assets/images/{slug}.webp" width="1500" height="1000" alt="{study['alt']}">
@@ -128,7 +123,7 @@ def render_home():
         work.append(f"""<section class="feature">
   <img src="assets/images/{slug}.webp" width="1500" height="1000" alt="{study['alt']}">
   <div>
-    <p class="label">Case study · Website &amp; client portal</p>
+    <p class="label">Case study · Private release candidate</p>
     <h2>{study['name']}</h2>
     <p>{study['summary']}</p>
     <a class="button" href="case-studies/{slug}/">Read the case study →</a>
