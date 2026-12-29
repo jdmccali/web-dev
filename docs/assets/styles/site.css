@@ -45,7 +45,9 @@ p, dd, li { color: var(--muted); font-size: 1.1rem; }
 .label { color: var(--gold); font-size: .82rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; margin: 0 0 1.2rem; }
 .byline, figcaption { font-size: .95rem; color: var(--muted); }
 figcaption { margin-top: .6rem; }
-.button {
+.visit { font-size: .95rem; }
+.visit a { margin-right: .25rem; font-size: 1rem; }
+.button, .visit a {
   display: inline-block;
   background: var(--gold);
   color: #17120c;
@@ -55,7 +57,7 @@ figcaption { margin-top: .6rem; }
   text-decoration: none;
   margin-top: .75rem;
 }
-.button:hover { background: #ffe1af; color: #17120c; }
+.button:hover, .visit a:hover { background: #ffe1af; color: #17120c; }
 img { display: block; width: 100%; height: auto; border-radius: .75rem; }
 .hero, .feature, .practice, .reading {
   display: grid;
